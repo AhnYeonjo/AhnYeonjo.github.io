@@ -332,6 +332,7 @@ a.ex-frame:hover{border-color:rgba(207,106,80,.78);transform:translateY(-2px)}
   transition:background-color .25s var(--ease),color .25s var(--ease),border-color .25s var(--ease)}
 .honor-btn::after{content:" ↗"}
 .honor-btn:hover{background-color:var(--accent);border-color:var(--accent);color:var(--paper)}
+.honor-actions{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
 
 /* ---------- certificate lightbox modal ---------- */
 .cert-modal{margin:auto;padding:0;border:1px solid var(--line-d);border-radius:3px;background:#17181a;color:var(--sand);
@@ -482,6 +483,8 @@ a.ex-frame:hover{border-color:rgba(207,106,80,.78);transform:translateY(-2px)}
   .honor-meta{font-size:.86rem}
   .honor-btn{justify-self:start;margin-top:6px;min-height:38px;display:inline-flex;align-items:center;
     font-size:.68rem;letter-spacing:.15em;padding:6px 14px}
+  .honor-actions{justify-content:flex-start;margin-top:6px}
+  .honor-actions .honor-btn{margin-top:0}
   .cert-modal{width:94vw;max-height:92dvh}
   .cert-modal-hd{padding:14px 16px}
   .cert-modal-body img{max-height:calc(92dvh - 184px)}
