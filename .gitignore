@@ -5,6 +5,7 @@
 
 !.gitignore
 !.nojekyll
+!CNAME
 !README.md
 !index.html
 !articles.html
